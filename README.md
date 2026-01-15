@@ -45,7 +45,7 @@
 
 
 
-*   `yolo26_infer.py`：主推理脚本
+*   `yolo26.py`：主推理脚本
 *   `postprocess_numpy.py`：YOLO26 后处理实现
 *   `utils.py`：包含 COCO_CLASSES（类别列表）和 COLORS（绘图颜色）
 
